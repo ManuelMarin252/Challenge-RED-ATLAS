@@ -1,0 +1,9 @@
+playwright==1.43.0
+loguru==0.7.2
+playwright-stealth
+fastapi
+uvicorn
+pydantic
+python-dotenv
+tenacity
+httpx

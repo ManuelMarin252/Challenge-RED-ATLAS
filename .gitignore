@@ -1,0 +1,28 @@
+# Environments
+venv/
+env/
+.env
+
+# Browser Profiles & Cookies
+chrome_profile/
+intercepted_headers.json
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database (descomentar si no quieres subir la BD con registros)
+# listings.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
